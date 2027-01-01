@@ -1,37 +1,37 @@
 <!-- ============================================================ -->
-<!--                  BROKEN NADEEM PROFILE README                -->
+<!--        BROKEN NADEEM • WHATSAPP SERVER PROFILE / REPO        -->
 <!-- ============================================================ -->
 
 <div align="center">
 
-<!-- Animated Waving Neon Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05050A,35:111827,70:4C1D95,100:00F5D4&height=220&section=header&text=BROKEN%20NADEEM&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=TERMUX%20%E2%80%A2%20PYTHON%20BOTS%20%E2%80%A2%20CLOUD%20APK%20WORKFLOWS&descAlignY=62&descSize=16&descColor=00F5D4" width="100%" alt="BROKEN NADEEM Banner"/>
+<!-- Waving Cyber Neon Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04050B,30:0F172A,65:6D28D9,100:00F5D4&height=240&section=header&text=BROKEN%20NADEEM&fontSize=60&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=WHATSAPP%20SERVER%20%E2%80%A2%20PYTHON%20FLASK%20%E2%80%A2%20TERMUX%20%26%20RENDER&descAlignY=62&descSize=16&descColor=00F5D4" width="100%" alt="BROKEN NADEEM Banner"/>
 
-<!-- Animated Typing SVG -->
+<!-- Animated Typing Headline -->
 <a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=700&lines=%E2%9A%A1+WELCOME+TO+BROKEN+NADEEM+SYSTEM;%F0%9F%90%8D+PYTHON+AUTOMATION+%26+BOT+DEVELOPER;%F0%9F%93%B1+TERMUX+%26+ANDROID+WORKFLOW+BUILDER;%F0%9F%9A%80+GITHUB+ACTIONS+CLOUD+APK+COMPILATION" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=21&duration=2400&pause=800&color=00F5D4&center=true&vCenter=true&width=760&lines=%F0%9F%93%A1+WHATSAPP+AUTOMATION+SERVER+%E2%80%A2+LIVE+CORE;%E2%9A%A1+FLASK+%2B+WEBSOCKET+CONSOLE+ENGINE;%F0%9F%94%90+FERNET+ENCRYPTED+STATE+%26+SQLITE+LOGS;%F0%9F%9A%80+24x7+RENDER+HOSTING+%2B+UPTIME+WATCH" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<!-- Live Profile Views & Badges -->
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=SYSTEM%20VIEWS&color=00F5D4&style=for-the-badge" alt="Profile Views"/>
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00F5D4?style=for-the-badge&logo=statuspage&logoColor=05050A&labelColor=111827" alt="Status"/>
-<img src="https://img.shields.io/badge/MODE-DARK%20CYBER-A855F7?style=for-the-badge&logo=matrix&logoColor=FFFFFF&labelColor=111827" alt="Mode"/>
+<!-- Glowing Status Pills -->
+<img src="https://img.shields.io/badge/SERVER-ACTIVE-00F5D4?style=for-the-badge&logo=whatsapp&logoColor=05050A&labelColor=0B1120" alt="Server Status"/>
+<img src="https://img.shields.io/badge/ENGINE-PYTHON%20%2B%20FLASK-A855F7?style=for-the-badge&logo=python&logoColor=FFFFFF&labelColor=0B1120" alt="Engine"/>
+<img src="https://img.shields.io/badge/CLOUD-RENDER%20READY-38BDF8?style=for-the-badge&logo=render&logoColor=FFFFFF&labelColor=0B1120" alt="Cloud"/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=VIEWS&color=EC4899&style=for-the-badge" alt="Views"/>
 
 </div>
 
-<!-- Animated Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3"/>
+<br/>
 
-### `>_` SYSTEM.PROFILE()
-```yaml
-name: "BROKEN NADEEM"
-environment: ["Android", "Termux", "Cloud / GitHub Actions"]
-core_stack: ["Python", "Flask", "Node.js", "Bash", "HTML/CSS"]
-focus:
-  - "Automation Bots & Real-Time Web Dashboards"
-  - "Custom Termux Tools & Animated CLI Banners"
-  - "Cloud APK Builds via GitHub Actions"
-  - "High-Contrast Dark & Neon Cyber UI"
-status: "Building Something Next-Level ⚡"
+<!-- Neon Pulse Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="4"/>
+
+## `>_` LIVE_SERVER_CONSOLE
+
+```text
+[07:36:01] [BOOT]    BROKEN-NADEEM WA-SERVER v3.4 initialized on port :8080
+[07:36:02] [CRYPTO]  Fernet session vault unlocked (SQLite WAL mode: OK)
+[07:36:03] [SOCKET]  WebSocket telemetry stream attached -> /ws/logs
+[07:36:04] [WORKER]  Queue dispatcher online | rate-limit guard: ACTIVE
+[07:36:05] [HEALTH]  Render heartbeat + Uptime monitor synced [200 OK]
